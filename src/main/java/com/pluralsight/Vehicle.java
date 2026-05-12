@@ -52,8 +52,8 @@ public class Vehicle extends Asset{
             value = 1000.00;
         }
 
-        if (odometer > 100000 && !makeModel.contains("Honda") && !makeModel.contains("Toyota")) {
-            value = value * 0.75;
+        if (odometer > 100000 && !(makeModel.contains("Honda") || !makeModel.contains("Toyota"))) {
+            value  *=  0.75;
         }
         return value;
 
