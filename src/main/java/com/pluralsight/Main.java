@@ -6,7 +6,7 @@ public class Main {
     public static void main(String[] args) {
         ArrayList<Asset> myAssets = new ArrayList<>();
         House myHouse = new House("my house ", "04/03/1980", 400000.00,
-                "Pittsburgh", 1 , 400, 200 );
+                "Pittsburgh", 1 , 1000, 1900 );
         House myProperty = new House("my property ", "04/03/1956", 900000.00,
                 "Pittsburgh", 2 , 10000000, 4000000 );
 
