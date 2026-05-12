@@ -1,5 +1,7 @@
 package com.pluralsight;
 
+import java.time.LocalDate;
+
 public class Vehicle extends Asset{
     private String makeModel;
     private int year;
@@ -39,7 +41,7 @@ public class Vehicle extends Asset{
     @Override
     public double getValue() {
         double value = 0.0;
-        int age = 2026 - year;
+        int age = LocalDate.now().getYear() - year;
         if (age <= 3){
             value = originalCost * (1 - 0.03 * age);
         }else if (age <= 6){
